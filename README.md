@@ -1,6 +1,6 @@
 # CROSSFIRE Observer Setup
 
-## Exploding's Simple Setup
+## Simple Setup
 * Download CrossfireObserver.cfg and place it into your CS2 cfg folder
   > _Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg_
 * Launch MyHUD and go through first time setup if needed
