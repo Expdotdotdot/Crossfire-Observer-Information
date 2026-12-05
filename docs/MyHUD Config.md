@@ -1,4 +1,4 @@
-# MyHUD Settings (Updated 11/14/26)
+# MyHUD Settings (Updated 12/5/26)
 
 # Personalization
 
@@ -29,6 +29,8 @@
 ***MVP Animation*** - Off
 
 ***Round Winner*** - On
+
+***C4 Damage Preview - On***
 
 ***Scoreboard Avatar*** - On
 
