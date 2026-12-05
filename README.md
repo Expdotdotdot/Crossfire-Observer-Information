@@ -8,6 +8,8 @@
 
   > Double check that settings are correct -> [MyHUD Configuration Settings](https://github.com/Expdotdotdot/Crossfire-Observer-Information/blob/7b4d58d0233ebceae39078e9925d6943e9468cf1/docs/MyHUD%20Config.md)
 
+  > Fullscreen minimap can be opened in a browser using this link -> http://localhost:36364/minimap/index.html#/minimap
+
   > **Remember to logout after finished**
 * Launch game using [HLAE](https://github.com/advancedfx/advancedfx)
   > Read HLAE documentation if unsure how to launch
