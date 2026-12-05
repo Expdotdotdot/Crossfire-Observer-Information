@@ -8,7 +8,7 @@
 
   > Double check that settings are correct -> [MyHUD Configuration Settings](https://github.com/Expdotdotdot/Crossfire-Observer-Information/blob/7b4d58d0233ebceae39078e9925d6943e9468cf1/docs/MyHUD%20Config.md)
 
-  > Remember to logout after finished
+  > **Remember to logout after finished**
 * Launch game using [HLAE](https://github.com/advancedfx/advancedfx)
   > Read HLAE documentation if unsure how to launch
 * Before entering server type `exec CrossfireObserver` into the console
