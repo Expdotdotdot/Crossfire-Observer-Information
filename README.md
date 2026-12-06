@@ -23,7 +23,7 @@
 
 ## Additional Info
 ### Faceit/ESEA Coaches
-- **This command must be set to 0 --> *spec_usenumberkeys_nobinds 0***
+- **This command must be set to 0 --> *spec_usenumberkeys_nobinds 0*** (already in CrossfireObserver.cfg)
 
 - Use the command --> *spec_player* followed by the player name to spectate the player that is not on 0-9, if the player name contains spaces "quotations" are necessary
 
