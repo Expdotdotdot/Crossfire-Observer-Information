@@ -1,5 +1,7 @@
 # CROSSFIRE Observer Setup
 
+<sub>Looking for production setup? That can be found [here](https://github.com/Expdotdotdot/Crossfire-Producer-Information)</sub>
+
 ## Simple Setup
 * Download CrossfireObserver.cfg and place it into your CS2 cfg folder
   > _Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg_
